@@ -1,1 +1,1 @@
-わさますは https://wasamas.net へ移動しました。
+welcome
